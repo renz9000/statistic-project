@@ -23,8 +23,4 @@ Open งานสถิติV_3.ipynb in Google Colab or Jupyter Notebook.
 Run the code cell.
 Choose 1 for raw data, 2 for grouped data, or 0 to exit.
 
-Only Python 3 and its standard library are needed.
-
-My role
-
-[Write what you did, for example: I wrote the program / I worked on the grouped data part as a member of a group.]
+Only Python 3 and its standard library are needed
